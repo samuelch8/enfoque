@@ -1,0 +1,31 @@
+{
+  "name": "enfoque",
+  "version": "1.0.0",
+  "description": "Enfoque: sistema de gestión para el estudio Felix Hernández Fotografía (portafolio público, área de clientes y panel del fotógrafo).",
+  "main": "src/server.js",
+  "private": true,
+  "engines": {
+    "node": ">=20.6"
+  },
+  "scripts": {
+    "start": "node --env-file=.env src/server.js",
+    "dev": "node --watch --env-file=.env src/server.js",
+    "setup-db": "node --env-file=.env scripts/setup-db.js",
+    "seed": "node --env-file=.env scripts/seed.js",
+    "seed:demo": "node --env-file=.env scripts/seed.js --demo",
+    "import:fotos": "node --env-file=.env scripts/importar-fotos.js",
+    "smoke": "node --env-file=.env scripts/smoke.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "bcryptjs": "^2.4.3",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mssql": "^11.0.1",
+    "multer": "^2.0.0",
+    "sharp": "^0.34.1"
+  }
+}

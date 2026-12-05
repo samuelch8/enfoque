@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Felix Hernández Fotografía</title>
+<meta name="description" content="Felix Hernández, fotógrafo de retrato, boudoir y fotografía conceptual en Costa Rica. Mirá el portafolio y agendá tu sesión.">
+<meta name="theme-color" content="#07090c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307090c'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%234fd1c5' font-family='Georgia,serif'%3EF%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+<div class="ambient"></div>
+<div class="bar t"></div><div class="bar b"></div>
+
+<header class="wrap">
+  <a class="brand" href="#/">Felix Hernández<small>Fotografía</small></a>
+  <nav id="nav" aria-label="Principal"></nav>
+</header>
+
+<div id="app"></div>
+
+<div id="modal-root"></div>
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Visor de fotos">
+  <button class="lb-x" id="lbx" type="button" aria-label="Cerrar">×</button>
+  <button class="lb-n prev" id="lbp" type="button" aria-label="Foto anterior">‹</button>
+  <figure class="lb-f"><div class="lb-img" id="lbimg"></div><figcaption id="lbc"></figcaption></figure>
+  <button class="lb-n next" id="lbn" type="button" aria-label="Foto siguiente">›</button>
+</div>
+<div class="toast" id="toast" role="status" hidden></div>
+
+<footer class="wrap">
+  <span>© <span id="year"></span> Felix Hernández Fotografía · Costa Rica · Las fotos están protegidas por derechos de autor.</span>
+  <span><a href="#/privacidad">Privacidad</a> · <a href="#/terminos">Términos</a></span>
+</footer>
+
+<noscript><p style="padding:24px;text-align:center">Este sitio necesita JavaScript activado para funcionar.</p></noscript>
+<script type="module" src="/js/app.js"></script>
+</body>
+</html>
